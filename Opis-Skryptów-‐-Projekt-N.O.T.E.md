@@ -16,6 +16,7 @@ direction - Kierunek w którym postać ma się poruszać kiedy klikamy klawisze 
 
 
 
+
 =====================DoubleJump.cs (w środku komponentu "ThePlayer")========================
 
 
