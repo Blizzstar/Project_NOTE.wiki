@@ -1,4 +1,4 @@
-==========================Movement.cs (w środku komponentu "PlayerRotator")=================================
+=====================Movement.cs (w środku komponentu "PlayerRotator")============================
 
 Transform:
 
