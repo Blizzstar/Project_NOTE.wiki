@@ -1,0 +1,1 @@
+DoubleJump.cs (w środku komponentu "ThePlayer")
