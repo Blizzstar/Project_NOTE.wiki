@@ -1,6 +1,7 @@
 **================================================================================**
 
 **||TRANSFORM||** (Prywatne Komponenty | **WIDOCZNE** w Inspektorze Unity):
+⠀
 
 **towerRotator [Tower (Transform)] -** Odpowiedzialny za obracanie wieży według środkowego punktu "Y" własnej osi.
 
