@@ -1,6 +1,6 @@
 =================================================================================
 
-**CHARACTERCONTROLLER** (Prywatny Komponent | WIDOCZNY w Inspektorze Unity):
+**CHARACTERCONTROLLER** (Prywatny Komponent | **WIDOCZNY** w Inspektorze Unity):
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
