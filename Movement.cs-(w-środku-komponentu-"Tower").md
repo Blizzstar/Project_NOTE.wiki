@@ -1,6 +1,6 @@
 **================================================================================**
 
-**TRANSFORM** (Prywatne Komponenty | **WIDOCZNE** w Inspektorze Unity):
+**||TRANSFORM||** (Prywatne Komponenty | **WIDOCZNE** w Inspektorze Unity):
 
 **towerRotator [Tower (Transform)] -** Odpowiedzialny za obracanie wieży według środkowego punktu "Y" własnej osi.
 
@@ -12,13 +12,13 @@
 
 **================================================================================**
 
-**LAYERMASK** (Prywatne Komponent | **WIDOCZNE** w Inspektorze Unity):
+**||LAYERMASK||** (Prywatne Komponent | **WIDOCZNE** w Inspektorze Unity):
 
 **playerCollisionMask [Player (LayerMask)] -** Maska znajdujące się w tym miejscu co punkty kolizyjne odpowiedzalna za wykrywanie czy wyznaczone kolizje mają styczność z warstwą "Player" aby było jakieś działanie (W tym przypadku zatrzymanie rotacji wieży).
 
 **================================================================================**
 
-**FLOAT** (Prywatne Zmienne | **NIE WIDOCZNE** w Inspektorze Unity):
+**||FLOAT||** (Prywatne Zmienne | **NIE WIDOCZNE** w Inspektorze Unity):
 
 **rotationSpeed -** Prędkość poruszania się wieży.
 
@@ -30,7 +30,7 @@
 
 **================================================================================**
 
-**BOOL** (Prywatne Zmienne | **NIE WIDOCZNE** w Inspektorze Unity):
+**||BOOL||** (Prywatne Zmienne | **NIE WIDOCZNE** w Inspektorze Unity):
 
 **isCollidingFromLeftSide -** Definiowany bool przez funkcje w kodzie "Physics.CheckSphere" który jest używany w pewnym if'ie aby sprawdzić czy kiedy gracz klika **PRAWY** przycisk poruszania się to czy ma kolizje z **LEWYM** colliderem czy nie.
 
