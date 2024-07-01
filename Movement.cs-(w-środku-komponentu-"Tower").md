@@ -1,6 +1,6 @@
-**=====================Movement.cs (w środku komponentu "Tower")======================**
+**================================================================================**
 
-**Transform** (Prywatne Komponenty | **WIDOCZNE** w Inspektorze Unity):
+**TRANSFORM** (Prywatne Komponenty | **WIDOCZNE** w Inspektorze Unity):
 
 **towerRotator [Tower (Transform)] -** Odpowiedzialny za obracanie wieży według środkowego punktu "Y" własnej osi.
 
@@ -10,15 +10,15 @@
 
 **rightSideCheck [RightSideCheck (Transform)] -** Punkt pozycyjny odpowiedzialny za miejsce stworzenia niewidzialnej kuli kolizyjnej za pomocą funkcji "Physics.CheckSphere" aby kiedy gracz dotknie boku platformy (**Z PRAWEJ STRONY**), to się wieża zatrzyma.
 
-**====================================================================================**
+**================================================================================**
 
-**LayerMask** (Prywatne Komponent | **WIDOCZNE** w Inspektorze Unity):
+**LAYERMASK** (Prywatne Komponent | **WIDOCZNE** w Inspektorze Unity):
 
 **playerCollisionMask [Player (LayerMask)] -** Maska znajdujące się w tym miejscu co punkty kolizyjne odpowiedzalna za wykrywanie czy wyznaczone kolizje mają styczność z warstwą "Player" aby było jakieś działanie (W tym przypadku zatrzymanie rotacji wieży).
 
-**====================================================================================**
+**================================================================================**
 
-**Float** (Prywatne Zmienne | **NIE WIDOCZNE** w Inspektorze Unity):
+**FLOAT** (Prywatne Zmienne | **NIE WIDOCZNE** w Inspektorze Unity):
 
 **rotationSpeed -** Prędkość poruszania się wieży.
 
@@ -28,9 +28,9 @@
 
 **movementScriptNullVariable -** Zmienna która posiada wartość "0" (Zrobiona aby nie było jakiś potencjalnych luk w kodzie).
 
-**====================================================================================**
+**================================================================================**
 
-**Bool** (Prywatne Zmienne | **NIE WIDOCZNE** w Inspektorze Unity):
+**BOOL** (Prywatne Zmienne | **NIE WIDOCZNE** w Inspektorze Unity):
 
 **isCollidingFromLeftSide -** Definiowany bool przez funkcje w kodzie "Physics.CheckSphere" który jest używany w pewnym if'ie aby sprawdzić czy kiedy gracz klika **PRAWY** przycisk poruszania się to czy ma kolizje z **LEWYM** colliderem czy nie.
 
