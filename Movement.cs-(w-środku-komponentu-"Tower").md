@@ -14,7 +14,7 @@
 
 **================================================================================**
 
-**LAYERMASK** (Prywatne Komponent | **WIDOCZNE** w Inspektorze Unity):
+**LAYERMASK** (Prywatny Komponent | **WIDOCZNE** w Inspektorze Unity):
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
