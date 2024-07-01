@@ -1,8 +1,8 @@
-============================================================================================
+=================================================================================
 
 CHARACTERCONTROLLER (Prywatny Komponent | WIDOCZNY w Inspektorze Unity):
 
-
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
 controller [PlayerRotator (Character Controller)] - Odpowiedzialny za czynność wykonania skoku postaci.
 
