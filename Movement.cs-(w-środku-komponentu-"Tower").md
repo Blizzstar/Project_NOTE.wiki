@@ -43,3 +43,5 @@
 **isCollidingFromLeftSide -** Definiowany bool przez funkcje w kodzie "Physics.CheckSphere" który jest używany w pewnym if'ie aby sprawdzić czy kiedy gracz klika **PRAWY** przycisk poruszania się to czy ma kolizje z **LEWYM** colliderem czy nie.
 
 **isCollidingFromRightSide -** Definiowany bool przez funkcje w kodzie "Physics.CheckSphere" który jest używany w pewnym if'ie aby sprawdzić czy kiedy gracz klika **LEWY** przycisk poruszania się to czy ma kolizje z **PRAWYM **colliderem czy nie. 
+
+**================================================================================**
