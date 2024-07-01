@@ -11,9 +11,13 @@
 **rightSideCheck [RightSideCheck (Transform)] -** Punkt pozycyjny odpowiedzialny za miejsce stworzenia niewidzialnej kuli kolizyjnej za pomocą funkcji "Physics.CheckSphere" aby kiedy gracz dotknie boku platformy (**Z PRAWEJ STRONY**), to się wieża zatrzyma.
 
 
+
+
 **LayerMask** (Prywatne Komponent | **WIDOCZNE** w Inspektorze Unity):
 
 **playerCollisionMask [Player (LayerMask)] -** Maska znajdujące się w tym miejscu co punkty kolizyjne odpowiedzalna za wykrywanie czy wyznaczone kolizje mają styczność z warstwą "Player" aby było jakieś działanie (W tym przypadku zatrzymanie rotacji wieży).
+
+
 
 
 **Float** (Prywatne Zmienne | **NIE WIDOCZNE** w Inspektorze Unity):
@@ -25,6 +29,8 @@
 **sideDistance -** Skala kuli kolizyjnej w punktach typu "left/right SideCheck".
 
 **movementScriptNullVariable -** Zmienna która posiada wartość "0" (Zrobiona aby nie było jakiś potencjalnych luk w kodzie).
+
+
 
 
 **Bool** (Prywatne Zmienne | **NIE WIDOCZNE** w Inspektorze Unity):
